@@ -18,6 +18,9 @@ vim.lsp.enable({
   'clangd',
   'rust_analyzer',
   'pyright',
+  'html',
+  'cssls',
+  'ts_ls',
 })
 
 -- colorscheme

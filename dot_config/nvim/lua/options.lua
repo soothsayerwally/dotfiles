@@ -21,5 +21,6 @@ vim.opt.smartcase = true
 vim.opt.scrolloff = 8
 vim.opt.signcolumn = "yes"
 
+vim.opt.termguicolors = true
 
 
