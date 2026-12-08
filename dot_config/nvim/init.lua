@@ -20,7 +20,7 @@ vim.lsp.enable({
   'pyright',
   'html',
   'cssls',
-  'ts_ls',
+  'tsc',
 })
 
 -- colorscheme
